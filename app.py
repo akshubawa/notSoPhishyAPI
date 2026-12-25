@@ -16,6 +16,8 @@ from dateutil.parser import parse
 from urllib.parse import urlparse
 import pickle
 
+import utils.transport
+import utils.session
 class PhishingChecker:
     def __init__(self, url, domain, response):
         self.url = url
